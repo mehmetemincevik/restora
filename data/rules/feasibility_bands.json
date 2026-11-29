@@ -1,0 +1,95 @@
+{
+  "_meta": {
+    "version": "0.2.0",
+    "note": "Ön fizibilite bantları. 2026 TL/m², KDV hariç, YALNIZCA uygulama (yapım); proje bedeli, kurul ve ihale süreleri dahil değil. Kaba gösterge: keşif/yaklaşık maliyet yerine geçmez. Tipolojiye göre ayrı veri bulunamadı; iki tipoloji aynı bantları kullanır.",
+    "scope_rule": "Kapsam sınıfı agent/restora_agent/feasibility.py içindeki şeffaf puanlamayla belirlenir (dar/orta/genis).",
+    "method": "orta = [KTB 2026 Turizm Tesisleri Birim Maliyetleri 'Restorasyon' kapalı alan 41.224 TL/m², ÇŞB 2026 Yapı Yaklaşık Birim Maliyetleri V-C (tarihi eser niteliğinde olup restore edilen yapılar) 48.750 TL/m²]; geniş = [V-C 48.750, V-D 53.500 TL/m² (KTB tescilli yapı yaklaşık maliyet yönteminin esas aldığı sınıf)]; dar = V-C'nin %25–50'si (VARSAYIM: bakım/basit onarım için resmî birim maliyet yok). Süreler: kamu restorasyon ihalelerindeki 'işin süresi' örnekleri (90, 450, 550 takvim günü) ve Vakıflar kiralama ihalelerindeki 2–3 yıllık restorasyon süreleri.",
+    "retrieved_on": "2026-11-29"
+  },
+  "bands": [
+    {
+      "typology": "kagir_anitsal",
+      "scope": "dar",
+      "cost_try_per_m2": [
+        12188,
+        24375
+      ],
+      "duration_months": [
+        3,
+        6
+      ],
+      "source": "VARSAYIM: ÇŞB 2026 V-C (48.750 TL/m²) × %25–50; süre: 90 günlük medrese restorasyonu ihalesi örneği",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "typology": "kagir_anitsal",
+      "scope": "orta",
+      "cost_try_per_m2": [
+        41224,
+        48750
+      ],
+      "duration_months": [
+        6,
+        15
+      ],
+      "source": "KTB 2026 Turizm Tesisleri Birim Maliyetleri (Restorasyon 41.224 TL/m²) + ÇŞB 2026 Yapı Yaklaşık Birim Maliyetleri Tebliği V-C (48.750 TL/m², RG 03.02.2026/33157); süre: kamu ihalesi örnekleri",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "typology": "kagir_anitsal",
+      "scope": "genis",
+      "cost_try_per_m2": [
+        48750,
+        53500
+      ],
+      "duration_months": [
+        15,
+        36
+      ],
+      "source": "ÇŞB 2026 Yapı Yaklaşık Birim Maliyetleri Tebliği V-C 48.750 / V-D 53.500 TL/m² (RG 03.02.2026/33157; KTB yaklaşık maliyet yöntemi 5-D); süre: Vakıflar ihaleleri 450–550 gün, 2–3 yıl",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "typology": "ahsap_sivil",
+      "scope": "dar",
+      "cost_try_per_m2": [
+        12188,
+        24375
+      ],
+      "duration_months": [
+        3,
+        6
+      ],
+      "source": "VARSAYIM: ÇŞB 2026 V-C (48.750 TL/m²) × %25–50; süre: 90 günlük medrese restorasyonu ihalesi örneği",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "typology": "ahsap_sivil",
+      "scope": "orta",
+      "cost_try_per_m2": [
+        41224,
+        48750
+      ],
+      "duration_months": [
+        6,
+        15
+      ],
+      "source": "KTB 2026 Turizm Tesisleri Birim Maliyetleri (Restorasyon 41.224 TL/m²) + ÇŞB 2026 Yapı Yaklaşık Birim Maliyetleri Tebliği V-C (48.750 TL/m², RG 03.02.2026/33157); süre: kamu ihalesi örnekleri",
+      "retrieved_on": "2026-11-29"
+    },
+    {
+      "typology": "ahsap_sivil",
+      "scope": "genis",
+      "cost_try_per_m2": [
+        48750,
+        53500
+      ],
+      "duration_months": [
+        15,
+        36
+      ],
+      "source": "ÇŞB 2026 Yapı Yaklaşık Birim Maliyetleri Tebliği V-C 48.750 / V-D 53.500 TL/m² (RG 03.02.2026/33157; KTB yaklaşık maliyet yöntemi 5-D); süre: Vakıflar ihaleleri 450–550 gün, 2–3 yıl",
+      "retrieved_on": "2026-11-29"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "_meta": {"version": "0.1.0", "note": "Yapı tipi kural modülleri. Agent, building_profile.typology'ye göre ilgili modülü prompt'a ve eleştirmene ekler."},
+  "typologies": {
+    "kagir_anitsal": {
+      "label": "Kagir anıtsal yapı (han, hamam, cami, medrese)",
+      "typical_damages": ["DMG-MORTAR-LOSS", "DMG-SALT", "DMG-RISING-DAMP", "DMG-STONE-EROSION", "DMG-CRACK-STRUCTURAL", "DMG-ROOF", "DMG-CEMENT-REPAIR", "DMG-HATIL-LOSS"],
+      "mandatory_steps": ["INT-DOC-LAB", "INT-ENGINEER", "INT-MAINTENANCE-PLAN"],
+      "forbidden": ["FORBID-CEMENT-MORTAR", "FORBID-ACRYLIC-PAINT", "FORBID-SANDBLAST", "FORBID-EPOXY-STRUCTURAL"],
+      "notes": ["Kubbe/tonoz/kemer itkisine bağlı çatlaklar mühendise devredilir.", "Kurşun örtü ve saçak detayları usta işidir."]
+    },
+    "ahsap_sivil": {
+      "label": "Geleneksel ahşap/karma sivil mimari (Osmanlı konutu, hımış, bağdadi)",
+      "typical_damages": ["DMG-TIMBER-ROT", "DMG-TIMBER-INSECT", "DMG-PLASTER-DETACH", "DMG-ROOF", "DMG-DEFORMATION", "DMG-MISSING", "DMG-LATER-ADDITION"],
+      "mandatory_steps": ["INT-DOC-LAB", "INT-ENGINEER", "INT-MAINTENANCE-PLAN"],
+      "forbidden": ["FORBID-CEMENT-MORTAR", "FORBID-ACRYLIC-PAINT", "FORBID-EPOXY-STRUCTURAL"],
+      "notes": ["Taşıyıcı ahşap iskeletin durumu fotoğraftan okunamaz; sıva altı açılım gerekebilir.", "Ahşap türü tespiti protezden önce yapılır."]
+    }
+  }
+}

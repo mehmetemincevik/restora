@@ -1,0 +1,46 @@
+# RESTORA: tüm servisler. Önce agent/.env ve api/.env dosyalarını .env.example'lardan oluşturun.
+# Zorunlu: api/.env içinde JWT_SECRET, ADMIN_EMAIL, ADMIN_PASSWORD; iki dosyada da aynı AGENT_TOKEN.
+# Başlat: docker compose up -d --build   •   Kayıt: docker compose logs -f api
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: restora
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-restora}
+      POSTGRES_DB: restora
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U restora"]
+      interval: 5s
+      retries: 10
+    # Dışarı açılmaz; yalnız api erişir. Yerelden bağlanmak için: ports: ["127.0.0.1:5432:5432"]
+
+  agent:
+    build: ./agent
+    env_file: ./agent/.env
+    environment:
+      DATA_DIR: /app/data
+      STORAGE_DIR: /app/storage
+    volumes:
+      - ./data:/app/data:ro
+      - storage:/app/storage
+    # Dışarı açılmaz; yalnız api erişir (AGENT_TOKEN ile).
+
+  api:
+    build: ./api
+    env_file: ./api/.env
+    environment:
+      DB_TYPE: postgres
+      DATABASE_URL: postgres://restora:${POSTGRES_PASSWORD:-restora}@db:5432/restora
+      AGENT_URL: http://agent:8001
+      STORAGE_DIR: /app/storage
+    volumes:
+      - storage:/app/storage
+    ports: ["3000:3000"]
+    depends_on:
+      db: { condition: service_healthy }
+      agent: { condition: service_healthy }
+
+volumes:
+  dbdata:
+  storage:

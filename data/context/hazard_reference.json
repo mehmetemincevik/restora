@@ -1,0 +1,27 @@
+{
+  "_meta": {
+    "version": "0.1.0",
+    "note": "RESMÎ OLMAYAN referans deprem tehlike değerleri. AFAD TDTH değeri yoksa yalnızca bilgi ve önceliklendirme için kullanılır; TBDY 2018 tasarımı için geçerli DEĞİLDİR, AFAD olarak gösterilmez. Değerler kaya zemin (referans), %10/50 yıl (475 yıl), ortalama (mean) hazard. Kaynak: EFEHR ESHM20 (CC BY 4.0). Değer uydurulmaz: portaldan okunup girilir.",
+    "how_to": "hazard.efehr.org → Hazard Spectra (veya Hazard Curves) → model: ESHM20 → koordinat → 10% in 50 years, mean → PGA (T=0), SA(0.2 s), SA(1.0 s) g cinsinden."
+  },
+  "locations": [
+    {
+      "id": "REF-HATAY",
+      "label": "Hatay / Antakya çevresi (demo)",
+      "lat": 36.120124,
+      "lon": 36.253382,
+      "model": "ESHM20 (EFEHR)",
+      "license": "CC BY 4.0",
+      "return_period_years": 475,
+      "site": "kaya (referans)",
+      "statistic": "arithmetic mean",
+      "pga": 0.33,
+      "sa_0_2": 0.81,
+      "sa_1_0": 0.22,
+      "retrieved_on": "2026-11-29",
+      "url": "https://efehr-portal.ethz.ch/hazard/",
+      "poe": "10% in 50 years",
+      "note": "EFEHR portal hazard spectra grafiğinden (PDF, raster) eksen kalibrasyonuyla sayısallaştırıldı; okuma payı ±%5. Atıf: Danciu et al. (2021), doi:10.12686/a15."
+    }
+  ]
+}

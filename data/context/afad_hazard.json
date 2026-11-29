@@ -1,0 +1,19 @@
+{
+  "_meta": {
+    "version": "0.1.0",
+    "note": "AFAD Türkiye Deprem Tehlike Haritası (tdth.afad.gov.tr) değerleri. Proje konumları için değerler haritadan elle alınıp buraya yazılır. Değer null ise agent 'AFAD değeri girilmemiş' der, tahmin yürütmez.",
+    "source_url": "https://tdth.afad.gov.tr/"
+  },
+  "locations": [
+    {
+      "id": "ANTALYA-ELMALI",
+      "label": "Antalya / Elmalı",
+      "lat": 36.7425849,
+      "lon": 29.9139002,
+      "pga_dd2": null,
+      "ss_dd2": null,
+      "s1_dd2": null,
+      "retrieved_on": null
+    }
+  ]
+}

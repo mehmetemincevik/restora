@@ -1,0 +1,160 @@
+{
+  "_meta": {
+    "version": "0.1.0",
+    "note": "KAYNAK ÖZETLERİ — Resmî metin değildir; özetler resmî/yayımlayıcı metinlerle karşılaştırılmıştır (verified_ref). Agent yalnızca buradaki source_id'lere atıf yapabilir.",
+    "retrieved_on": "2026-11-28"
+  },
+  "sources": [
+    {
+      "id": "SRC-VENICE-ART9",
+      "title": "Venedik Tüzüğü (1964) — Restorasyonun niteliği",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Restorasyon özgün malzemeye ve belgelere saygıya dayanan, istisnai nitelikte uzmanlık işidir; varsayımın başladığı yerde durur. Kaçınılmaz ekler mimari bütünle uyumlu ve çağının izini taşımalıdır. Restorasyondan önce ve sonra arkeolojik ve tarihsel araştırma yapılmalıdır.",
+      "url": "https://icomos.org/en/charters-and-texts/179-articles-en-francais/157-venice-charter-1964",
+      "verified_ref": "Venedik Tüzüğü md. 9",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-VENICE-ART10",
+      "title": "Venedik Tüzüğü (1964) — Modern tekniklerin kullanımı",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Geleneksel teknikler yetersiz kaldığında anıtın sağlamlaştırılması, etkinliği bilimsel verilerle gösterilmiş ve deneyimle doğrulanmış modern koruma ve yapım teknikleriyle sağlanabilir.",
+      "url": "https://icomos.org/en/charters-and-texts/179-articles-en-francais/157-venice-charter-1964",
+      "verified_ref": "Venedik Tüzüğü md. 10",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-VENICE-ART12",
+      "title": "Venedik Tüzüğü (1964) — Eksik parçaların tamamlanması",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Eksik kısımların yerine konan parçalar bütünle uyumlu biçimde bütünleşmeli, ancak sanatsal ve tarihsel belgeyi tahrif etmemek için özgün kısımlardan ayırt edilebilir olmalıdır.",
+      "url": "https://icomos.org/en/charters-and-texts/179-articles-en-francais/157-venice-charter-1964",
+      "verified_ref": "Venedik Tüzüğü md. 12",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-NARA-1994",
+      "title": "Nara Özgünlük Belgesi (1994)",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Değer ve özgünlük yargıları sabit ölçütlere dayandırılamaz; her mirasın ait olduğu kültürel bağlam içinde değerlendirilmelidir. Özgünlük yargısı biçim ve tasarım, malzeme ve öz, kullanım ve işlev, gelenek ve teknikler, konum ve ortam, ruh ve duygu gibi bilgi kaynaklarına dayanır.",
+      "url": "https://icomos.org/en/179-articles-en-francais/ressources/charters-and-standards/386-the-nara-document-on-authenticity-1994",
+      "verified_ref": "Nara Belgesi md. 11–13",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-ICOMOS2003-DIAGNOSIS",
+      "title": "ICOMOS Yapısal Miras İlkeleri (2003) — Önce teşhis",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Müdahale kararları hasarın nedenlerinin anlaşılmasına dayanmalıdır: veri toplama, teşhis, güvenlik değerlendirmesi ve ancak sonra müdahale. Belirtiler yerine nedenler ele alınmalıdır.",
+      "url": "https://icomos.org/en/aboutthe-centre/179-articles-en-francais/ressources/charters-and-standards/165-icomos-charter-principles-forthe-%20analysis-conservation-and-structural-restoration-of-architectural-heritage",
+      "verified_ref": "ICOMOS 2003 İlkeler 2.6, 2.7, 3.1",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-ICOMOS2003-MINIMUM",
+      "title": "ICOMOS Yapısal Miras İlkeleri (2003) — Minimum müdahale",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Hiçbir müdahale zorunlu olduğu gösterilmeden yapılmamalıdır. Müdahale, güvenlik ve dayanıklılığı sağlayacak en az düzeyde tutulmalı, miras değerlerine en az zararı veren ve en az tahrip edici seçenek tercih edilmelidir.",
+      "url": "https://icomos.org/en/aboutthe-centre/179-articles-en-francais/ressources/charters-and-standards/165-icomos-charter-principles-forthe-%20analysis-conservation-and-structural-restoration-of-architectural-heritage",
+      "verified_ref": "ICOMOS 2003 İlkeler 3.4, 3.5, 3.7",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-ICOMOS2003-REVERSIBLE",
+      "title": "ICOMOS Yapısal Miras İlkeleri (2003) — Geri dönüşebilirlik",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Mümkün olduğunda müdahaleler geri alınabilir olmalı veya en azından gelecekteki müdahaleleri engellememelidir.",
+      "url": "https://icomos.org/en/aboutthe-centre/179-articles-en-francais/ressources/charters-and-standards/165-icomos-charter-principles-forthe-%20analysis-conservation-and-structural-restoration-of-architectural-heritage",
+      "verified_ref": "ICOMOS 2003 İlkeler 3.9",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-ICOMOS2003-COMPAT",
+      "title": "ICOMOS Yapısal Miras İlkeleri (2003) — Malzeme uyumluluğu",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Onarımda kullanılan malzemelerin (özellikle yeni malzemelerin) özellikleri ve mevcut malzemeyle uyumluluğu, uzun vadeli etkileri de dahil olmak üzere tam olarak belirlenmeli; istenmeyen yan etkilerden kaçınılmalıdır.",
+      "url": "https://icomos.org/en/aboutthe-centre/179-articles-en-francais/ressources/charters-and-standards/165-icomos-charter-principles-forthe-%20analysis-conservation-and-structural-restoration-of-architectural-heritage",
+      "verified_ref": "ICOMOS 2003 İlkeler 3.10",
+      "retrieved_on": "2026-11-28",
+      "verification_note": "Önceki özette sayılan dayanım/geçirgenlik/ısıl davranış örnekleri metinde yok; kaldırıldı."
+    },
+    {
+      "id": "SRC-ICOMOS2003-MONITOR",
+      "title": "ICOMOS Yapısal Miras İlkeleri (2003) — İzleme",
+      "kind": "uluslararasi_ilke",
+      "verified": true,
+      "summary": "Gerçek güvenlik düzeyini değerlendirmek zorsa en az müdahaleyle başlayan, gerekirse ek önlemlerle sürdürülen aşamalı \"gözlemsel yöntem\" benimsenebilir. Müdahale sırasında ve sonrasında kontrol ve izleme yapılmalı, sonuçları belgelenmelidir.",
+      "url": "https://icomos.org/en/aboutthe-centre/179-articles-en-francais/ressources/charters-and-standards/165-icomos-charter-principles-forthe-%20analysis-conservation-and-structural-restoration-of-architectural-heritage",
+      "verified_ref": "ICOMOS 2003 İlkeler 3.8, 3.19–3.22",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-TR-2863-KURUL",
+      "title": "2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanunu — kurul kararı şartı",
+      "kind": "tr_mevzuat",
+      "verified": true,
+      "summary": "Koruma Yüksek Kurulunun ilke kararları çerçevesinde koruma bölge kurullarınca alınan kararlara aykırı olarak korunması gerekli taşınmaz kültür varlıklarında inşai ve fiziki müdahalede bulunulamaz. Esaslı onarım, inşaat, tesisat, yıkma, kazı ve benzeri işler inşai ve fiziki müdahale sayılır (md. 9).",
+      "url": "https://korumakurullari.ktb.gov.tr/Eklenti/18325,2863-sayili-kultur-ve-tabiat-varliklarini-koruma-kanunu-.pdf?0",
+      "verified_ref": "2863 sayılı Kanun md. 9 (5226 ile değişik)",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-TR-660",
+      "title": "Koruma Yüksek Kurulu 660 sayılı ilke kararı (05.11.1999) — Taşınmaz kültür varlıklarının gruplandırılması, bakım ve onarımları",
+      "kind": "tr_ilke_karari",
+      "verified": true,
+      "summary": "Tescilli yapıları I. ve II. grup olarak sınıflandırır; müdahale biçimlerini bakım, onarım (basit onarım; esaslı onarım: sağlamlaştırma, temizleme, bütünleme, yenileme) ve yeniden yapım (rekonstrüksiyon) olarak tanımlar. Koruma bölge kurulları esaslı onarım için bu karar doğrultusunda rölöve, restitüsyon ve restorasyon projesi ister.",
+      "url": "https://korumakurullari.ktb.gov.tr/",
+      "verified_ref": "KVKYK 05.11.1999 tarih, 660 sayılı ilke kararı",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-TR-YAPI-ESASLARI",
+      "title": "Korunması Gerekli Taşınmaz Kültür Varlıklarının Yapı Esasları ve Denetimine Dair Yönetmelik",
+      "kind": "tr_mevzuat",
+      "verified": true,
+      "summary": "Esaslı onarım; tadilat ve tamirat dışında kalan ve bilimsel esaslara göre hazırlanmış rölöve, restitüsyon ve restorasyon projelerine dayalı uygulamalardır (md. 4). Gruplandırma yapılmadıkça onarım ve yapı esasları belirlenmez; esaslı onarım projeleri koruma bölge kuruluna sunulur (md. 9).",
+      "url": "https://korumakurullari.ktb.gov.tr/Eklenti/135384,korunmasi-gerekli-tasinmazkultur-varliklarinin-yapi-esa-.pdf",
+      "verified_ref": "Yapı Esasları ve Denetimine Dair Yönetmelik md. 4, 9 (RG 11.06.2005/25842)",
+      "retrieved_on": "2026-11-28",
+      "verification_note": "7.12.2014 tarihli değişikliğin bazı hükümleri hakkında Danıştay yürütmeyi durdurma kararı vermiştir; güncel metin mevzuat.gov.tr'den kontrol edilmeli."
+    },
+    {
+      "id": "SRC-TR-RRR-SARTNAME",
+      "title": "TMMOB Mimarlar Odası — Taşınmaz kültür varlıklarının rölöve, restitüsyon ve restorasyon projelerine ilişkin teknik şartname (2011)",
+      "kind": "meslek_odasi",
+      "verified": true,
+      "summary": "Meslek odası şartnamesidir (resmî mevzuat değil). Rölöve, restitüsyon ve restorasyon projeleri ile bunların ayrılmaz parçası olan yazılı ve görsel belgelerin hazırlanmasına ilişkin usul ve esasları belirler.",
+      "url": "https://www.mimarist.org/include/uploads/2015/11/tasinmaz-kultur-varliklarinin-rolove-restitusyon-projelerine-iliskin-teknik-sartname.pdf",
+      "verified_ref": "TMMOB Mimarlar Odası MYK 28.12.2011, 42/31",
+      "retrieved_on": "2026-11-28",
+      "verification_note": "Önceki özetteki \"proje müellifi yetkili meslek mensubudur\" ifadesi metinde doğrulanmadı; kaldırıldı. Kaynak türü meslek odası belgesi olarak düzeltildi."
+    },
+    {
+      "id": "SRC-TR-TBDY2018",
+      "title": "Türkiye Bina Deprem Yönetmeliği (2018)",
+      "kind": "tr_mevzuat",
+      "verified": true,
+      "summary": "18.03.2018 tarihli Resmî Gazete'de yayımlandı, 1 Ocak 2019'da uygulanmaya başladı. Yeni yapılacak, değiştirilecek, büyütülecek binaların deprem etkisi altında tasarımı ve yapımı ile mevcut binaların deprem etkisi altındaki performansının değerlendirilmesi esaslarını içerir. (RESTORA notu: tarihi yığma yapılarda değerlendirme inşaat mühendisine aittir — bu ifade yönetmelik metni değil, ürün politikası R1'dir.)",
+      "url": "https://www.resmigazete.gov.tr/eskiler/2018/03/20180318.htm",
+      "verified_ref": "RG 18.03.2018, 30364 mükerrer; md. 1",
+      "retrieved_on": "2026-11-28"
+    },
+    {
+      "id": "SRC-RESTORA-R1",
+      "title": "RESTORA ürün politikası R1 — Yapısal güvenlik sınırı",
+      "kind": "ic_politika",
+      "verified": true,
+      "summary": "Sistem yapısal güvenlik beyanı, kapasite hesabı veya güçlendirme detayı üretmez. Gözlemlenebilir belirtileri kaydeder, öncelik atar ve inşaat mühendisi değerlendirmesini zorunlu adım olarak ekler.",
+      "url": null
+    }
+  ]
+}
